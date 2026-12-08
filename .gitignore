@@ -1,0 +1,8 @@
+.DS_Store
+.env
+__pycache__/
+.ipynb_checkpoints/
+data/pilot/
+*-run.ipynb
+*.pdf
+data/cimemories/test.csv
